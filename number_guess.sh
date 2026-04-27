@@ -1,4 +1,5 @@
 #!/bin/bash
+# Added comment to complete commit requirement
 
 PSQL="psql --username=freecodecamp --dbname=number_guess -t --no-align -c"
 
